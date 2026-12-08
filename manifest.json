@@ -13,16 +13,16 @@
                 "changelog": "Achievement Badges for Jellyfin v2.4.4.",
                 "targetAbi": "12.0.0.0",
                 "sourceUrl": "https://github.com/Loneliyzzz/test/releases/download/v2.4.4/Jellyfin.Plugin.AchievementBadges_2.4.4.1.zip",
-                "checksum": "2D8B0A66FF320EC875FA01BD9DBDE06A",
-                "timestamp": "2026-12-08T03:31:44Z"
+                "checksum": "D7D21F85E92121CDA763DAEC480CE03F",
+                "timestamp": "2026-12-08T03:56:57Z"
             },
             {
                 "version": "2.4.4.0",
                 "changelog": "Achievement Badges for Jellyfin v2.4.4.",
                 "targetAbi": "10.11.0.0",
                 "sourceUrl": "https://github.com/Loneliyzzz/test/releases/download/v2.4.4/Jellyfin.Plugin.AchievementBadges_2.4.4.0.zip",
-                "checksum": "840BF6DC9DBF2390ED31345183921F75",
-                "timestamp": "2026-12-08T03:31:44Z"
+                "checksum": "8C2BC302762882A089E778EEE2F67D8D",
+                "timestamp": "2026-12-08T03:56:57Z"
             },
             {
                 "version": "2.4.3.1",
