@@ -9,6 +9,22 @@
         "imageUrl": "https://raw.githubusercontent.com/Loneliyzzz/Jellyfin-Achievements-Releases/main/assets/plugin-card.png",
         "versions": [
             {
+                "version": "2.4.6.1",
+                "changelog": "Toast is now a image instead of SVG",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/Loneliyzzz/test/releases/download/v2.4.6/Jellyfin.Plugin.AchievementBadges_2.4.6.1.zip",
+                "checksum": "B912F034BA1FB96B5B46120B91F3605A",
+                "timestamp": "2026-12-08T04:17:10Z"
+            },
+            {
+                "version": "2.4.6.0",
+                "changelog": "Toast is now a image instead of SVG",
+                "targetAbi": "10.11.0.0",
+                "sourceUrl": "https://github.com/Loneliyzzz/test/releases/download/v2.4.6/Jellyfin.Plugin.AchievementBadges_2.4.6.0.zip",
+                "checksum": "1CF0446AFBE64ACAA2735B90CADF2FB6",
+                "timestamp": "2026-12-08T04:17:10Z"
+            },
+            {
                 "version": "2.4.5.1",
                 "changelog": "Updated Admin Panel",
                 "targetAbi": "12.0.0.0",
