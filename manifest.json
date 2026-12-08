@@ -1,0 +1,29 @@
+[
+    {
+        "guid": "d9f4b7d2-6c4d-4d7e-9d2d-1c6b4f8e2a11",
+        "name": "Achievement Badges",
+        "description": "Unlockable viewing achievement badges for Jellyfin users.",
+        "overview": "Unlockable viewing achievement badges for Jellyfin users.",
+        "owner": "Loneliyzzz",
+        "category": "General",
+        "imageUrl": "https://raw.githubusercontent.com/Loneliyzzz/Jellyfin-Achievements-Releases/main/assets/plugin-card.png",
+        "versions": [
+            {
+                "version": "2.4.3.1",
+                "changelog": "Achievement Badges for Jellyfin v2.4.3.",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/Loneliyzzz/Jellyfin-Achievements-Releases/releases/download/v2.4.3/Jellyfin.Plugin.AchievementBadges_2.4.3.1.zip",
+                "checksum": "C9D45A2E2ED0312E847F9D037822C503",
+                "timestamp": "2026-12-08T03:13:12Z"
+            },
+            {
+                "version": "2.4.3.0",
+                "changelog": "Achievement Badges for Jellyfin v2.4.3.",
+                "targetAbi": "10.11.0.0",
+                "sourceUrl": "https://github.com/Loneliyzzz/Jellyfin-Achievements-Releases/releases/download/v2.4.3/Jellyfin.Plugin.AchievementBadges_2.4.3.0.zip",
+                "checksum": "6870677D7A37006FAAB0C7FAB267D148",
+                "timestamp": "2026-12-08T03:13:12Z"
+            }
+        ]
+    }
+]
