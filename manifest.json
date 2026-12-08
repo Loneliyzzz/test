@@ -9,6 +9,22 @@
         "imageUrl": "https://raw.githubusercontent.com/Loneliyzzz/Jellyfin-Achievements-Releases/main/assets/plugin-card.png",
         "versions": [
             {
+                "version": "2.4.5.1",
+                "changelog": "Updated Admin Panel",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/Loneliyzzz/test/releases/download/v2.4.5/Jellyfin.Plugin.AchievementBadges_2.4.5.1.zip",
+                "checksum": "A1DFC2D7FE84782DF704196BBBDF2B51",
+                "timestamp": "2026-12-08T04:04:58Z"
+            },
+            {
+                "version": "2.4.5.0",
+                "changelog": "Updated Admin Panel",
+                "targetAbi": "10.11.0.0",
+                "sourceUrl": "https://github.com/Loneliyzzz/test/releases/download/v2.4.5/Jellyfin.Plugin.AchievementBadges_2.4.5.0.zip",
+                "checksum": "14A828DE35A437AC49D32C386C956A6D",
+                "timestamp": "2026-12-08T04:04:58Z"
+            },
+            {
                 "version": "2.4.4.1",
                 "changelog": "Achievement Badges for Jellyfin v2.4.4.",
                 "targetAbi": "12.0.0.0",
